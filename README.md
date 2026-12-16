@@ -12,8 +12,12 @@ My focus is on building coding-agent workflows, harnesses, and developer tools t
 ### Notable Projects
 
 **Agent Harness**
-- [zero-langfuse](https://github.com/nathanpt/zero-langfuse) — Langfuse observability for Zero
-- [omp-langfuse](https://github.com/nathanpt/omp-langfuse) — Langfuse observability for oh-my-pi
+- [omp-langfuse](https://github.com/nathanpt/omp-langfuse) — Langfuse observability for OMP (oh-my-pi)
+- [opencode-langfuse](https://github.com/nathanpt/opencode-langfuse) — Langfuse observability for OpenCode v2
+- [zero-langfuse](https://github.com/nathanpt/zero-langfuse) — Langfuse observability for Zero, traced from its persisted session log
+- [agy-langfuse](https://github.com/nathanpt/agy-langfuse) — Langfuse observability for the Google Antigravity CLI
+
+*One design applied per harness, not four competing tools: one trace per run, one generation per model call with computed cost, one observation per tool call. OMP and OpenCode trace live from inside the agent, Zero traces post-hoc from its session log, and Antigravity runs as an out-of-process hook. See [langfuse-plugins](https://github.com/nathanpt/langfuse-plugins) for the side-by-side comparison.*
 
 **Published Skills**
 - [agent-skills](https://github.com/nathanpt/agent-skills) — Portable, evidence-driven skills for AI coding agents, beginning with `harness-bootstrap`.
@@ -27,4 +31,4 @@ My focus is on building coding-agent workflows, harnesses, and developer tools t
 
 Feel free to explore the repositories below or reach out if you're working in similar areas.
 
-*Updated June 2026*
+*Updated December 2026*
